@@ -1,3 +1,12 @@
+# v2.1.122 (2026-12-07)
+
+* Added support for JAR Cart (`jar-cart.json`, `jar-cart.xml`)
+* Extended support for Docker (`compose.yml`, `compose.yaml`)
+* Extended support for Vitest (`vitest-base.config.{js|ts|cjs|cts|mjs|mts}`)
+* Extended support for Assembly (`*.ld`)
+* Added folder icon for components (`component`, `components`, `_component`, `_components`, `inc`, `include`, `includes`, `_includes`)
+* Added folder icon for assets (`asset`, `assets`, `_assets`)
+
 # v2.1.121 (2026-04-07)
 
 * Added support for Excalidraw (`*.excalidraw`, `*.excakudraw.{png|jpg|jpeg|svg|avif|webp}` )
