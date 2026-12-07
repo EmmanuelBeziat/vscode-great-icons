@@ -963,6 +963,7 @@
 		"tres": "_f_godottres",
 		"asm": "_f_assembly",
 		"s": "_f_assembly",
+		"ld": "_f_assembly",
 		"sentryclirc": "_f_sentry",
 		"marko": "_f_marko",
 		"axaml": "_f_avalonia",
