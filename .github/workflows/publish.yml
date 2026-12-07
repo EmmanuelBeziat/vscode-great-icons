@@ -26,4 +26,6 @@ jobs:
             echo "Tag $GITHUB_REF_NAME does not match package.json $version"
             exit 1
           fi
-      - run: npx --yes @vscode/vsce@4.1.1 publish --oidc
+      - run: npm ci
+      # vscode:prepublish runs the build (icons.json generation + validation)
+      - run: npx vsce publish --oidc

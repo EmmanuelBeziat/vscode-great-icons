@@ -10,3 +10,5 @@ logo.png
 images/preview.png
 src/**
 tsconfig.json
+dist/**
+CONTRIBUTING.md

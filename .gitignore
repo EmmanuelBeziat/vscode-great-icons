@@ -4,3 +4,4 @@ app
 npm-debug.log
 *.vsix
 dist
+icons.json
