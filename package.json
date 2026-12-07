@@ -50,6 +50,8 @@
 	},
 	"homepage": "https://github.com/EmmanuelBeziat/vscode-great-icons#readme",
 	"devDependencies": {
-		"@vscode/vsce": "^4.1.1"
+		"@types/node": "^22.20.7",
+		"@vscode/vsce": "^4.1.1",
+		"typescript": "^7.0.2"
 	}
 }

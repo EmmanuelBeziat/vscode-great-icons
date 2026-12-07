@@ -8,3 +8,5 @@ ISSUE_TEMPLATE.md
 logo.png
 *.vsix
 images/preview.png
+src/**
+tsconfig.json
