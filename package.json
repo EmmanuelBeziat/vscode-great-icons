@@ -8,8 +8,8 @@
 		"vscode": "^1.100.0"
 	},
 	"scripts": {
-		"publish": "npm run patch",
-		"patch": "vsce publish patch"
+		"package": "vsce package",
+		"release": "npm version patch && git push --follow-tags"
 	},
 	"categories": [
 		"Other",

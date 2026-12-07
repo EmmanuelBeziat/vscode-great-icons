@@ -1,4 +1,4 @@
-# v2.1.122 (2026-12-07)
+# v2.1.122 && v2.1.123 (2026-12-07)
 
 * Added support for JAR Cart (`jar-cart.json`, `jar-cart.xml`)
 * Extended support for Docker (`compose.yml`, `compose.yaml`)
@@ -6,6 +6,7 @@
 * Extended support for Assembly (`*.ld`)
 * Added folder icon for components (`component`, `components`, `_component`, `_components`, `inc`, `include`, `includes`, `_includes`)
 * Added folder icon for assets (`asset`, `assets`, `_assets`)
+* Switch to trusted Publishing on marketplace
 
 # v2.1.121 (2026-04-07)
 
