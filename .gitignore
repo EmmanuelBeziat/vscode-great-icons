@@ -3,3 +3,4 @@ app
 .vscode-test/**
 npm-debug.log
 package-lock.json
+*.vsix

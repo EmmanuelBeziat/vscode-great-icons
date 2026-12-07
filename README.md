@@ -20,7 +20,7 @@ I can add more icons if you need, [open a **new** issue](https://github.com/Emma
 
 ## Changelog
 
-[See full changelog here](https://github.com/EmmanuelBeziat/vscode-great-icons/blob/master/CHANGELOG.md)
+[See full changelog here](https://github.com/EmmanuelBeziat/vscode-great-icons/blob/main/CHANGELOG.md)
 
 ## Follow me
 
