@@ -1,3 +1,7 @@
+# v2.1.125 (2026-12-09)
+
+* Correct color for asset folder icon
+
 # v2.1.122 && v2.1.123 (2026-12-07)
 
 * Added support for JAR Cart (`jar-cart.json`, `jar-cart.xml`)
